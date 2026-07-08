@@ -1,0 +1,373 @@
+/* ==========================================
+   RESPONSIVE DESIGN
+   Weather Dashboard
+========================================== */
+
+/* Large Desktop (1400px and below) */
+@media (max-width:1400px){
+
+.container{
+    width:95%;
+}
+
+.details{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.aqi-container{
+    grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+/* Laptop (1200px and below) */
+@media (max-width:1200px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+.search-box{
+    width:100%;
+    justify-content:center;
+}
+
+.search-box input{
+    width:70%;
+}
+
+.weather-main h1{
+    font-size:60px;
+}
+
+.details{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.sun-card{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.aqi-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.weekly-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Tablet (992px and below) */
+@media (max-width:992px){
+
+.container{
+    padding:20px;
+}
+
+header h1{
+    font-size:32px;
+}
+
+.weather-card{
+    padding:25px;
+}
+
+.weather-main img{
+    width:120px;
+}
+
+.weather-main h1{
+    font-size:50px;
+}
+
+.weather-main h3{
+    font-size:24px;
+}
+
+.details{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.card{
+    padding:20px;
+}
+
+.card i{
+    font-size:30px;
+}
+
+.card p{
+    font-size:20px;
+}
+
+.sun-card{
+    grid-template-columns:1fr;
+}
+
+.hourly-container{
+    display:flex;
+    overflow-x:auto;
+    gap:15px;
+    padding-bottom:10px;
+}
+
+.hourly-container .card{
+    min-width:140px;
+}
+
+.weekly-container{
+    grid-template-columns:1fr;
+}
+
+.aqi-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Mobile Landscape (768px and below) */
+@media (max-width:768px){
+
+header{
+    text-align:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+.search-box{
+    width:100%;
+}
+
+.search-box input{
+    width:100%;
+}
+
+.weather-main img{
+    width:100px;
+}
+
+.weather-main h1{
+    font-size:42px;
+}
+
+.weather-main h3{
+    font-size:20px;
+}
+
+.location h2{
+    font-size:28px;
+}
+
+.details{
+    grid-template-columns:1fr;
+}
+
+.card{
+    width:100%;
+}
+
+.aqi-container{
+    grid-template-columns:1fr;
+}
+
+.history ul{
+    padding-left:20px;
+}
+
+footer{
+    text-align:center;
+    font-size:14px;
+}
+
+}
+
+/* Mobile (576px and below) */
+@media (max-width:576px){
+
+.container{
+    width:95%;
+    padding:15px;
+}
+
+.weather-card{
+    padding:20px;
+}
+
+.weather-main img{
+    width:90px;
+}
+
+.weather-main h1{
+    font-size:36px;
+}
+
+.weather-main h3{
+    font-size:18px;
+}
+
+.location h2{
+    font-size:24px;
+}
+
+.date-time{
+    font-size:14px;
+}
+
+.card{
+    padding:18px;
+}
+
+.card i{
+    font-size:26px;
+}
+
+.card h4{
+    font-size:16px;
+}
+
+.card p{
+    font-size:18px;
+}
+
+.sunrise,
+.sunset{
+    padding:20px;
+}
+
+.sunrise i,
+.sunset i{
+    font-size:35px;
+}
+
+.sunrise p,
+.sunset p{
+    font-size:20px;
+}
+
+.forecast h2,
+.air-quality h2,
+.history h2{
+    font-size:22px;
+}
+
+.hourly-container .card{
+    min-width:120px;
+}
+
+.weekly-container .card{
+    width:100%;
+}
+
+.aq-card{
+    padding:18px;
+}
+
+.aq-card h3{
+    font-size:18px;
+}
+
+.aq-card p{
+    font-size:22px;
+}
+
+.search-box input{
+    font-size:15px;
+}
+
+.search-box button{
+    width:55px;
+}
+
+}
+
+/* Small Mobile (400px and below) */
+@media (max-width:400px){
+
+header h1{
+    font-size:22px;
+}
+
+.weather-main h1{
+    font-size:30px;
+}
+
+.weather-main img{
+    width:80px;
+}
+
+.location h2{
+    font-size:20px;
+}
+
+.card{
+    padding:15px;
+}
+
+.card p{
+    font-size:16px;
+}
+
+.sunrise,
+.sunset{
+    padding:15px;
+}
+
+.search-box input{
+    padding:12px;
+}
+
+.search-box button{
+    width:50px;
+}
+
+footer{
+    font-size:12px;
+}
+
+}
+
+/* Extra Small Devices */
+@media (max-width:320px){
+
+.container{
+    padding:10px;
+}
+
+header h1{
+    font-size:18px;
+}
+
+.weather-main h1{
+    font-size:26px;
+}
+
+.weather-main img{
+    width:70px;
+}
+
+.card{
+    padding:12px;
+}
+
+.card i{
+    font-size:22px;
+}
+
+.card h4{
+    font-size:14px;
+}
+
+.card p{
+    font-size:15px;
+}
+
+.search-box input{
+    font-size:14px;
+}
+
+}

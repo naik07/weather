@@ -1,0 +1,472 @@
+/* ==========================================
+   animation.css
+   Premium Weather Dashboard Animations
+========================================== */
+
+/* Smooth Scrolling */
+html{
+    scroll-behavior:smooth;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.container{
+    animation:fadeIn 1s ease;
+}
+
+/* Floating Weather Icon */
+@keyframes floating{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+.weather-main img{
+    animation:floating 3s ease-in-out infinite;
+}
+
+/* Weather Card Hover */
+.weather-card{
+    transition:.4s;
+}
+
+.weather-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+/* Detail Card Animation */
+.card{
+    animation:fadeIn .8s ease;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+/* AQI Card Animation */
+.aq-card{
+    transition:.3s;
+}
+
+.aq-card:hover{
+    transform:scale(1.05);
+}
+
+/* Search Button */
+.search-box button{
+    transition:.3s;
+}
+
+.search-box button:hover{
+    transform:scale(1.08);
+}
+
+.search-box button:active{
+    transform:scale(.95);
+}
+
+/* Search Input Focus */
+.search-box input{
+    transition:.3s;
+}
+
+.search-box input:focus{
+    box-shadow:0 0 15px rgba(255,255,255,.4);
+}
+
+/* Floating Background */
+.background{
+    animation:gradientMove 15s infinite alternate;
+}
+
+@keyframes gradientMove{
+
+    0%{
+        filter:hue-rotate(0deg);
+    }
+
+    100%{
+        filter:hue-rotate(35deg);
+    }
+
+}
+
+/* Hourly Forecast Cards */
+
+.hourly-container .card{
+
+    transition:.3s;
+
+}
+
+.hourly-container .card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+/* Weekly Forecast */
+
+.weekly-container .card{
+
+    transition:.4s;
+
+}
+
+.weekly-container .card:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* Recent Search */
+
+.history li{
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.history li:hover{
+
+    padding-left:12px;
+
+}
+
+/* Footer */
+
+footer{
+
+    animation:fadeIn 2s;
+
+}
+
+/* Loader */
+
+.loader{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.6);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+.hidden{
+
+    display:none;
+
+}
+
+.spinner{
+
+    width:70px;
+
+    height:70px;
+
+    border:7px solid rgba(255,255,255,.3);
+
+    border-top:7px solid white;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* Pulse Animation */
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.04);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.temperature{
+
+    animation:pulse 2s infinite;
+
+}
+
+/* Glowing Cards */
+
+.card:hover{
+
+    box-shadow:0 0 25px rgba(255,255,255,.25);
+
+}
+
+/* Weather Icon Glow */
+
+.weather-main img:hover{
+
+    filter:drop-shadow(0 0 18px #FFD54F);
+
+}
+
+/* Button Ripple */
+
+.search-box button{
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.search-box button::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:0;
+
+    background:rgba(255,255,255,.4);
+
+    border-radius:50%;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    transition:.5s;
+
+}
+
+.search-box button:hover::before{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+/* Floating Clouds */
+
+@keyframes clouds{
+
+    from{
+
+        transform:translateX(-200px);
+
+    }
+
+    to{
+
+        transform:translateX(100vw);
+
+    }
+
+}
+
+.cloud{
+
+    position:absolute;
+
+    top:15%;
+
+    font-size:55px;
+
+    opacity:.15;
+
+    animation:clouds 45s linear infinite;
+
+}
+
+/* Rain Effect */
+
+@keyframes rain{
+
+    from{
+
+        transform:translateY(-100px);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(100vh);
+
+        opacity:0;
+
+    }
+
+}
+
+.rain{
+
+    position:absolute;
+
+    width:2px;
+
+    height:18px;
+
+    background:white;
+
+    opacity:.4;
+
+    animation:rain 1s linear infinite;
+
+}
+
+/* Snow */
+
+@keyframes snow{
+
+    from{
+
+        transform:translateY(-50px) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(100vh) rotate(360deg);
+
+    }
+
+}
+
+.snow{
+
+    position:absolute;
+
+    color:white;
+
+    font-size:14px;
+
+    animation:snow 8s linear infinite;
+
+}
+
+/* Fade Up */
+
+.fade-up{
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* Image Hover */
+
+img{
+
+    transition:.4s;
+
+}
+
+img:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* Section Animation */
+
+section{
+
+    animation:fadeIn 1s ease;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#1f2d3d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4FC3F7;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#29B6F6;
+
+}

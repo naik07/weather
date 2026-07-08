@@ -1,0 +1,240 @@
+/* ==========================================
+   darkmode.css
+   Weather Dashboard Theme
+========================================== */
+
+/* Smooth Theme Transition */
+
+body,
+.container,
+.weather-card,
+.card,
+.sunrise,
+.sunset,
+.aq-card,
+.search-box input,
+.search-box button,
+.history li,
+footer{
+    transition:all 0.4s ease;
+}
+
+/* ==========================================
+   DARK MODE (Default)
+========================================== */
+
+body.dark-mode{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:#ffffff;
+}
+
+body.dark-mode .weather-card,
+body.dark-mode .card,
+body.dark-mode .sunrise,
+body.dark-mode .sunset,
+body.dark-mode .aq-card{
+
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+}
+
+body.dark-mode input{
+
+    background:rgba(255,255,255,0.12);
+    color:white;
+}
+
+body.dark-mode input::placeholder{
+
+    color:#d6d6d6;
+}
+
+body.dark-mode footer{
+
+    color:#cccccc;
+}
+
+body.dark-mode .history li{
+
+    color:white;
+}
+
+body.dark-mode .history li:hover{
+
+    color:#4FC3F7;
+}
+
+body.dark-mode .card:hover,
+body.dark-mode .weather-card:hover{
+
+    box-shadow:0 12px 35px rgba(255,255,255,.08);
+}
+
+/* ==========================================
+   LIGHT MODE
+========================================== */
+
+body.light-mode{
+
+    background:linear-gradient(135deg,#e3f2fd,#ffffff,#bbdefb);
+    color:#222;
+}
+
+body.light-mode .weather-card,
+body.light-mode .card,
+body.light-mode .sunrise,
+body.light-mode .sunset,
+body.light-mode .aq-card{
+
+    background:rgba(255,255,255,.75);
+    color:#222;
+    border:1px solid rgba(0,0,0,.08);
+    backdrop-filter:blur(18px);
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4,
+body.light-mode p{
+
+    color:#222;
+}
+
+body.light-mode input{
+
+    background:white;
+    color:#222;
+    border:1px solid #ccc;
+}
+
+body.light-mode input::placeholder{
+
+    color:#777;
+}
+
+body.light-mode .search-box button{
+
+    background:#1976D2;
+    color:white;
+}
+
+body.light-mode .search-box button:hover{
+
+    background:#1565C0;
+}
+
+body.light-mode .history li{
+
+    color:#333;
+}
+
+body.light-mode .history li:hover{
+
+    color:#1976D2;
+}
+
+body.light-mode footer{
+
+    color:#555;
+}
+
+body.light-mode .card:hover{
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+/* ==========================================
+   ICON COLORS
+========================================== */
+
+body.dark-mode i{
+
+    color:#FFD54F;
+}
+
+body.light-mode i{
+
+    color:#1565C0;
+}
+
+/* ==========================================
+   BUTTON STYLES
+========================================== */
+
+.theme-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    z-index:999;
+
+    transition:.3s;
+}
+
+body.dark-mode .theme-btn{
+
+    background:#FFD54F;
+    color:#222;
+}
+
+body.light-mode .theme-btn{
+
+    background:#1565C0;
+    color:white;
+}
+
+.theme-btn:hover{
+
+    transform:scale(1.1) rotate(15deg);
+}
+
+/* ==========================================
+   SELECTION COLOR
+========================================== */
+
+::selection{
+
+    background:#2196F3;
+    color:white;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+body.light-mode::-webkit-scrollbar-track{
+
+    background:#eeeeee;
+}
+
+body.light-mode::-webkit-scrollbar-thumb{
+
+    background:#1976D2;
+}
+
+body.dark-mode::-webkit-scrollbar-track{
+
+    background:#222;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb{
+
+    background:#4FC3F7;
+}

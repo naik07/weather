@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="background"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1><i class="fa-solid fa-cloud-sun"></i> Weather Dashboard</h1>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                >
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            <div class="location">
+                <h2 id="cityName">Bengaluru</h2>
+                <p id="country">India</p>
+            </div>
+
+            <div class="weather-main">
+
+                <img
+                    id="weatherIcon"
+                    src="https://openweathermap.org/img/wn/01d@2x.png"
+                    alt="Weather Icon">
+
+                <h1 id="temperature">30°C</h1>
+
+                <h3 id="weatherCondition">
+                    Clear Sky
+                </h3>
+
+            </div>
+
+            <div class="date-time">
+                <p id="date">Monday, July 8</p>
+                <p id="time">10:30 AM</p>
+            </div>
+
+        </section>
+
+        <!-- Weather Details -->
+        <section class="details">
+
+            <div class="card">
+                <i class="fa-solid fa-temperature-half"></i>
+                <h4>Feels Like</h4>
+                <p id="feelsLike">32°C</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-droplet"></i>
+                <h4>Humidity</h4>
+                <p id="humidity">65%</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-wind"></i>
+                <h4>Wind</h4>
+                <p id="wind">15 km/h</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-gauge-high"></i>
+                <h4>Pressure</h4>
+                <p id="pressure">1012 hPa</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-eye"></i>
+                <h4>Visibility</h4>
+                <p id="visibility">10 km</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-sun"></i>
+                <h4>UV Index</h4>
+                <p id="uv">5</p>
+            </div>
+
+        </section>
+
+        <!-- Sunrise & Sunset -->
+        <section class="sun-card">
+
+            <div class="sunrise">
+                <i class="fa-solid fa-sun"></i>
+                <h3>Sunrise</h3>
+                <p id="sunrise">06:05 AM</p>
+            </div>
+
+            <div class="sunset">
+                <i class="fa-solid fa-moon"></i>
+                <h3>Sunset</h3>
+                <p id="sunset">06:48 PM</p>
+            </div>
+
+        </section>
+
+        <!-- Hourly Forecast -->
+        <section class="forecast">
+
+            <h2>Today's Forecast</h2>
+
+            <div class="hourly-container" id="hourlyForecast">
+
+                <!-- JavaScript will generate forecast cards -->
+
+            </div>
+
+        </section>
+
+        <!-- Weekly Forecast -->
+        <section class="forecast">
+
+            <h2>7-Day Forecast</h2>
+
+            <div class="weekly-container" id="weeklyForecast">
+
+                <!-- JavaScript will generate weekly forecast -->
+
+            </div>
+
+        </section>
+
+        <!-- Air Quality -->
+        <section class="air-quality">
+
+            <h2>Air Quality</h2>
+
+            <div class="aqi-container">
+
+                <div class="aq-card">
+                    <h3>AQI</h3>
+                    <p id="aqi">45</p>
+                </div>
+
+                <div class="aq-card">
+                    <h3>PM2.5</h3>
+                    <p id="pm25">18</p>
+                </div>
+
+                <div class="aq-card">
+                    <h3>PM10</h3>
+                    <p id="pm10">25</p>
+                </div>
+
+                <div class="aq-card">
+                    <h3>CO</h3>
+                    <p id="co">210</p>
+                </div>
+
+                <div class="aq-card">
+                    <h3>NO₂</h3>
+                    <p id="no2">15</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Searches -->
+        <section class="history">
+
+            <h2>Recent Searches</h2>
+
+            <ul id="historyList">
+                <li>Bengaluru</li>
+                <li>Mumbai</li>
+                <li>Delhi</li>
+            </ul>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                © 2026 Weather Dashboard |
+                Designed by Akash
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loader" class="loader hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="api.js"></script>
+<script src="search.js"></script>
+<script src="forecast.js"></script>
+<script src="airquality.js"></script>
+<script src="animation.js"></script>
+<script src="darkmode.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
